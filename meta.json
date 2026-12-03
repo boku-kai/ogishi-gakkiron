@@ -1,0 +1,40 @@
+{
+ "id": "w180",
+ "repo": "ogishi-gakkiron",
+ "repository": "https://github.com/boku-kai/ogishi-gakkiron",
+ "title": "楽毅論",
+ "writer": "王羲之",
+ "script": "楷書",
+ "era": "東晋",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [],
+ "glyphs": {
+  "index": "glyphs/glyphs.json",
+  "count": 569,
+  "books": [
+   {
+    "book": "楽毅論 餘清斎帖本 (1938 年の複製)",
+    "year": "1938",
+    "source": "https://dl.ndl.go.jp/pid/1108311",
+    "holder": "国立国会図書館",
+    "count": 569,
+    "scripts": {
+     "楷書": 569
+    }
+   }
+  ]
+ },
+ "card": {
+  "file": "card.jpg",
+  "source": "https://dl.ndl.go.jp/pid/1108311/1/22",
+  "license": "保護期間満了 (インターネット公開)",
+  "artist": "",
+  "credit": "国立国会図書館デジタルコレクション (楽毅論 餘清斎帖本 (1938 年の複製))"
+ }
+}
